@@ -1,0 +1,26 @@
+CAMPAIGN: Project BachpanShala
+ORGANIZATION: InAmigos Foundation
+TAGLINE: Nurturing Young Minds, Building Bright Futures
+OBJECTIVE: Help children access learning opportunities, community learning sessions, digital literacy, life-skills training, mentorship and school supplies.
+
+AI TOOLS USED:
+- ChatGPT: campaign planning, copywriting, visual direction and code assistance.
+- Lovable: planned AI-powered refinement and deployment workflow.
+
+TECHNOLOGY:
+React, Vite, CSS, GitHub (source management), Lovable (planned publishing).
+
+OFFICIAL CAMPAIGN PAGE:
+https://inamigosfoundation.org.in/causes/bachpanshala
+
+OFFICIAL FOUNDATION WEBSITE:
+https://www.inamigosfoundation.org.in/
+
+VOLUNTEER FORM NOTE:
+The current form opens an email draft to support@inamigosfoundation.org.in and does not store submitted information. A live database-backed form requires foundation approval and configuration.
+
+IMAGE NOTE:
+The website currently uses illustrative Unsplash education photography, not verified photographs of campaign beneficiaries. Replace with approved official campaign photographs before public promotional use.
+
+LIVE WEBSITE:
+[Add after deployment]
